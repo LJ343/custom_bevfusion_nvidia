@@ -1,0 +1,45 @@
+# ---> ROS2
+install/
+log/
+build/
+model/
+
+# Ignore generated docs
+*.dox
+*.wikidoc
+
+# eclipse stuff
+.project
+.cproject
+
+# qcreator stuff
+CMakeLists.txt.user
+
+srv/_*.py
+*.pcd
+*.pyc
+qtcreator-*
+*.user
+
+*~
+
+# Emacs
+.#*
+
+# Colcon custom files
+COLCON_IGNORE
+AMENT_IGNORE
+
+.vscode/
+.clang-format
+buffer/
+rosbag2*
+
+# 推理产物
+*.engine
+*.plan
+*.trt
+*.onnx
+*.pth
+*.tensor
+
